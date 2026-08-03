@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>talone.store - Premium Mobile Customization</title>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- ================= NEW ADBLUEMEDIA LOCKER SCRIPT ================= -->
+  <script type="text/javascript">
+    var Svgmg_gtC_KogUic = {"it":4623222,"key":"f129a"};
+  </script>
+  <script src="https://d16016.xyz/bd2f273.js"></script>
+
+  <style>
+    /* ==================== GLOBAL STYLES ==================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0d0f17;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      overflow-x: hidden;
+      padding: 20px;
+    }
+
+    /* Background Ambient Glows */
+    .bg-glow {
+      position: absolute;
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      filter: blur(120px);
+      z-index: -1;
+      opacity: 0.5;
+    }
+    .glow-1 { top: 10%; left: 15%; background: #00f2fe; }
+    .glow-2 { bottom: 10%; right: 15%; background: #4facfe; }
+
+    /* Header Brand */
+    header {
+      margin-top: 20px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .brand-name {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #00c6ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: lowercase;
+      text-shadow: 0 0 30px rgba(0, 242, 254, 0.3);
+    }
+
+    /* Page Containers */
+    .page {
+      display: none;
+      width: 100%;
+      max-width: 900px;
+      animation: fadeIn 0.5s ease-in-out forwards;
+    }
+
+    .page.active {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin-bottom: 25px;
+      color: #a0aec0;
+      text-align: center;
+    }
+
+    /* Grid Layout */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .cards-grid.single-card {
+      display: flex;
+      justify-content: center;
+    }
+    .cards-grid.single-card .card {
+      max-width: 420px;
+      width: 100%;
+    }
+
+    /* ==================== ANIMATED GLOW CARDS ==================== */
+    .card {
+      position: relative;
+      background: rgba(23, 27, 44, 0.85);
+      border-radius: 24px;
+      padding: 35px 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border: 2px solid transparent;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    /* COLOR CHANGING BORDER */
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 26px;
+      background: linear-gradient(45deg, #ff0055, #7a00ff, #00e5ff, #ff0055);
+      background-size: 300% 300%;
+      z-index: -1;
+      animation: glowingBorder 4s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes glowingBorder {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(0, 229, 255, 0.3);
+    }
+
+    .card-icon {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.2));
+    }
+
+    .card-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    /* ==================== MOYENNE LOGOS (CUSTOM VIBRANT) ==================== */
+    
+    /* Vibrant Android Battery Visual */
+    .android-battery-wrapper {
+      position: relative;
+      width: 70px;
+      height: 120px;
+      border: 4px solid #00ff88;
+      border-radius: 16px;
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.4);
+      margin-bottom: 20px;
+    }
+    .android-battery-wrapper::before {
+      content: '';
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 24px;
+      height: 8px;
+      background: #00ff88;
+      border-radius: 4px 4px 0 0;
+    }
+    .android-battery-fill {
+      width: 100%;
+      height: 80%;
+      background: linear-gradient(180deg, #00ff88 0%, #00b359 100%);
+      border-radius: 8px;
+      animation: batteryPulse 2s infinite alternate;
+    }
+    .android-battery-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #fff;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+    }
+
+    @keyframes batteryPulse {
+      0% { opacity: 0.7; box-shadow: 0 0 10px #00ff88; }
+      100% { opacity: 1; box-shadow: 0 0 25px #00ff88; }
+    }
+
+    /* Moyenne iOS Battery Visual */
+    .ios-battery-icon {
+      font-size: 4.5rem;
+      color: #00e5ff;
+      text-shadow: 0 0 20px rgba(0, 229, 255, 0.6);
+      margin-bottom: 20px;
+      animation: floatIcon 3s ease-in-out infinite;
+    }
+
+    /* Moyenne Notch / Dynamic Island Visual */
+    .notch-medium-icon {
+      width: 110px;
+      height: 34px;
+      background: #000;
+      border-radius: 20px;
+      border: 2px solid rgba(0, 229, 255, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      margin-bottom: 25px;
+      box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+      animation: floatIcon 3s ease-in-out infinite alternate;
+    }
+    .notch-medium-dot {
+      width: 12px;
+      height: 12px;
+      background: #151515;
+      border-radius: 50%;
+      box-shadow: inset 0 0 3px rgba(255,255,255,0.2);
+    }
+    .notch-medium-camera {
+      width: 15px;
+      height: 15px;
+      background: #091220;
+      border-radius: 50%;
+      border: 2px solid #00c6ff;
+    }
+
+    @keyframes floatIcon {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-6px); }
+    }
+
+    /* Activate Button */
+    .btn-activate {
+      width: 100%;
+      padding: 16px 24px;
+      border: none;
+      border-radius: 14px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%);
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .btn-activate:hover {
+      background: linear-gradient(135deg, #0072ff 0%, #00c6ff 100%);
+      box-shadow: 0 8px 25px rgba(0, 114, 255, 0.7);
+      transform: scale(1.02);
+    }
+
+    /* Back Button */
+    .btn-back {
+      margin-bottom: 25px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-back:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* ==================== STATS & FEATURES (SEF7A LOWLA) ==================== */
+    .stats-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      width: 100%;
+      margin-top: 40px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+
+    .stat-number {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #00f2fe;
+      margin-bottom: 5px;
+    }
+
+    .stat-desc {
+      font-size: 0.85rem;
+      color: #a0aec0;
+    }
+
+    .features-list {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      width: 100%;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      background: rgba(0, 242, 254, 0.05);
+      padding: 8px 16px;
+      border-radius: 30px;
+      border: 1px solid rgba(0, 242, 254, 0.2);
+    }
+
+    .feature-item i {
+      color: #00ff88;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- Header Section -->
+  <header>
+    <h1 class="brand-name">talone.store</h1>
+  </header>
+
+  <!-- ================= PAGE 1: OS SELECTION ================= -->
+  <main id="page1" class="page active">
+    <p class="section-title">Select Your Operating System</p>
+    <div class="cards-grid">
+      
+      <!-- Android Card -->
+      <div class="card" onclick="navigateTo('page-android')">
+        <i class="fa-brands fa-android card-icon" style="color: #a4c639;"></i>
+        <h2 class="card-title">Android</h2>
+        <button class="btn-activate">Select OS</button>
+      </div>
+
+      <!-- iOS Card -->
+      <div class="card" onclick="navigateTo('page-ios')">
+        <i class="fa-brands fa-apple card-icon"></i>
+        <h2 class="card-title">iOS</h2>
+        <button class="btn-activate">Select OS</button>
+      </div>
+
+    </div>
+
+    <!-- Momayizat & Stats mn teht les cadres -->
+    <div class="stats-container">
+      <div class="stat-box">
+        <div class="stat-number"><i class="fa-solid fa-users"></i> 12,223+</div>
+        <div class="stat-desc">Users Entered Today</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number"><i class="fa-solid fa-bolt"></i> Instant</div>
+        <div class="stat-desc">Activation Speed</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number"><i class="fa-solid fa-shield-halved"></i> 100%</div>
+        <div class="stat-desc">Safe & Secure</div>
+      </div>
+    </div>
+
+    <div class="features-list">
+      <div class="feature-item"><i class="fa-solid fa-circle-check"></i> No Root / Jailbreak</div>
+      <div class="feature-item"><i class="fa-solid fa-circle-check"></i> Works on all Devices</div>
+      <div class="feature-item"><i class="fa-solid fa-circle-check"></i> Lifetime Access</div>
+    </div>
+  </main>
+
+
+  <!-- ================= PAGE 2 (ANDROID): BATTERY ONLY ================= -->
+  <main id="page-android" class="page">
+    <button class="btn-back" onclick="navigateTo('page1')">
+      <i class="fa-solid fa-arrow-left"></i> Back
+    </button>
+    <p class="section-title">Android Services</p>
+    
+    <div class="cards-grid single-card">
+      <div class="card">
+        <!-- Dynamic Vibrant Android Battery Visual -->
+        <div class="android-battery-wrapper">
+          <div class="android-battery-fill"></div>
+          <span class="android-battery-text">100%</span>
+        </div>
+        <h2 class="card-title">Change My Battery Phone</h2>
+        <button class="btn-activate" onclick="handleActivate()">Activate Now</button>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- ================= PAGE 2 (iOS): BATTERY & NOTCH ================= -->
+  <main id="page-ios" class="page">
+    <button class="btn-back" onclick="navigateTo('page1')">
+      <i class="fa-solid fa-arrow-left"></i> Back
+    </button>
+    <p class="section-title">iOS Customizations</p>
+    
+    <div class="cards-grid">
+      
+      <!-- Option 1: Change Battery (Moyenne Size) -->
+      <div class="card">
+        <i class="fa-solid fa-battery-charging ios-battery-icon"></i>
+        <h2 class="card-title">Change My Battery iPhone</h2>
+        <button class="btn-activate" onclick="handleActivate()">Activate Now</button>
+      </div>
+
+      <!-- Option 2: Change Notch (Moyenne Size) -->
+      <div class="card">
+        <!-- Dynamic Island / Notch Medium visual -->
+        <div class="notch-medium-icon">
+          <div class="notch-medium-camera"></div>
+          <div class="notch-medium-dot"></div>
+        </div>
+        <h2 class="card-title">Change My Notch iPhone</h2>
+        <button class="btn-activate" onclick="handleActivate()">Activate Now</button>
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ================= JAVASCRIPT NAVIGATION & LOCKER ================= -->
+  <script>
+    // Navigation Function between pages
+    function navigateTo(pageId) {
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(page => page.classList.remove('active'));
+
+      const targetPage = document.getElementById(pageId);
+      if (targetPage) {
+        targetPage.classList.add('active');
+      }
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Call AdBlueMedia Content Locker on "Activate Now" click
+    function handleActivate() {
+      if (typeof _xA === "function") {
+        _xA(); // Opens the locker
+      } else {
+        console.error("Locker script not loaded yet.");
+      }
+    }
+  </script>
+</body>
+</html>
